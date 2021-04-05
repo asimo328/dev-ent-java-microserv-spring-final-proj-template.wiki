@@ -6,8 +6,9 @@ This project is to record mobile payment transaction. It can be used to track us
 * /listAllTrans with GET method
 * /addTran with POST method
 
+This project uses spring framework java microservice. Java microservices interact with MySQL database on AWS running Jetty Web Server.
+
 For reference, please refer to the following sections:
-Java microservices interact with MySQL database on AWS running Jetty Web Server.
 
 ## Schema of the database:
 CREATE DATABASE mobile_pay_db;<br/>
